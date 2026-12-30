@@ -3,7 +3,7 @@
   "name": "G.S. Ste Elizabeth Nyamiyaga — Morning Quiz Monitoring System",
   "short_name": "Morning Quiz",
   "description": "School assessment and monitoring system",
-  "start_url": "./launcher.html",
+ "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
